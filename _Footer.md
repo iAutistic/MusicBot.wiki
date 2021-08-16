@@ -1,0 +1,5 @@
+[![Downloads](https://img.shields.io/github/downloads/iAutistic/MusicBot/total?color=%23)](https://github.com/iAutistic/MusicBot/releases/latest)
+[![Stars](https://img.shields.io/github/stars/iAutistic/MusicBot)](https://github.com/iAutistic/MusicBot/stargazers)
+[![Release](https://img.shields.io/github/v/release/iAutistic/MusicBot)](https://github.com/iAutistic/MusicBot/releases/latest)
+[![License](https://img.shields.io/github/license/iAutistic/MusicBot)](https://github.com/iAutistic/MusicBot/blob/main/LICENSE)
+[![CodeFactor](https://www.codefactor.io/repository/github/iautistic/musicbot/badge)](https://www.codefactor.io/repository/github/iautistic/musicbot)
