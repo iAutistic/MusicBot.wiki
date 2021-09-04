@@ -6,6 +6,8 @@
 ***
 
 ## Resources
+- [[Full Command Reference]]
+- [[Example Config]]
 
 ***
 
