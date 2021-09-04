@@ -10,3 +10,5 @@
 ***
 
 ### Other Links
+- [Discussions](https://github.com/iAutistic/MusicBot/discussions)
+- [Development Server](https://youtu.be/dQw4w9WgXcQ)
