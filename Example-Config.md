@@ -3,13 +3,13 @@ module.exports = {
   // This sets the token for the bot to log in with
   // This MUST be a bot token (user tokens will not work)
   // If you don't know how to get a bot token, please see the guide here:
-  // URL
+  // https://github.com/iAutistic/MusicBot/wiki/Getting-a-Bot-Token
 
   token: "BOT_TOKEN_HERE",
 
   // This sets the owner of the bot
   // This needs to be the owner's ID (a 17-18 digit number)
-  // URL
+  // https://github.com/iAutistic/MusicBot/wiki/Finding-Your-User-ID
 
   owner: "0",
 
