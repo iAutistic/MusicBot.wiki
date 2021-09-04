@@ -48,7 +48,7 @@ module.exports = {
   loading: "⌚",
   searching: "🔎",
 
-  //options
-  //Soon
+  // options
+  // Soon
 };
 ```
