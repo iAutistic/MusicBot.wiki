@@ -3,3 +3,4 @@
 [![Release](https://img.shields.io/github/v/release/iAutistic/MusicBot)](https://github.com/iAutistic/MusicBot/releases/latest)
 [![License](https://img.shields.io/github/license/iAutistic/MusicBot)](https://github.com/iAutistic/MusicBot/blob/main/LICENSE)
 [![CodeFactor](https://www.codefactor.io/repository/github/iautistic/musicbot/badge)](https://www.codefactor.io/repository/github/iautistic/musicbot)
+[![Discord](https://discordapp.com/api/guilds/885163201103294494/widget.png)](https://discord.gg/MV4asRcYxg)
