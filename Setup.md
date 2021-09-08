@@ -8,6 +8,11 @@ Soon
 ## 3. Edit the config file
 
 Soon
+```
+token: pKthkgqggeUFzTkRzWcYKfmptHMkc7QpWggrJDYq5w2qGM7UMT4X
+owner: 659729856434536448
+prefix: "!"
+```
 
 ## 4. Run MusicBot
 
