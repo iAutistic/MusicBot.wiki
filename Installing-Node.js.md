@@ -16,6 +16,10 @@ Step 2: Install Node.js and NPM from Browser. Once the installer finishes downlo
 
 Step 3: Verify Installation.
 
+## Mac 
+
+Soon
+
 ## Linux 
 
 ### Node.js LTS (v14.x):
