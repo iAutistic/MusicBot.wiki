@@ -27,10 +27,6 @@ Config:
   # You can make the game "Playing X", "Listening to X", or "Watching X"
   # where X is the title. If you don't include an action, it will use the
   # default of "Playing"
-  # PLAYING
-  # STREAMING
-  # LISTENING
-  # WATCHING
 
   game: "DEFAULT"
 
