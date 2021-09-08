@@ -2,6 +2,8 @@
 - **[[Setup]]**
 - [Latest Release Download](https://github.com/iAutistic/MusicBot/releases/latest)
 - [[Installing Node.js]]
+- [[Getting a Bot Token]]
+- [[Finding Your User ID]]
 
 ***
 
